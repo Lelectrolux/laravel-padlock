@@ -1,0 +1,41 @@
+{
+  "name": "lelectrolux/laravel-padlock",
+  "license": "proprietary",
+  "type": "library",
+  "description": "Ask for a password, a la http auth",
+  "require": {
+    "php": "^8.4",
+    "laravel/framework": "^13.0"
+  },
+  "require-dev": {
+    "laravel/pint": "^1.24.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Lelectrolux\\Padlock\\": "src/"
+    }
+  },
+  "config": {
+    "sort-packages": true
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Lelectrolux\\Padlock\\PadlockServiceProvider"
+      ]
+    }
+  },
+  "authors": [
+    {
+      "name": "Lelectrolux",
+      "email": "Lelectrolux@users.noreply.github.com"
+    }
+  ],
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "scripts": {
+    "pint": [
+      "@php vendor/bin/pint --ansi"
+    ]
+  }
+}
