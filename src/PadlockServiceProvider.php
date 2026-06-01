@@ -11,7 +11,7 @@ class PadlockServiceProvider extends ServiceProvider
     public function boot(): void
     {
         $configPath = __DIR__.'/../config/padlock.php';
-        $viewsPath = __DIR__.'/../config/padlock.php';
+        $viewsPath = __DIR__.'/../views/';
 
         $this->mergeConfigFrom($configPath, 'padlock');
 
