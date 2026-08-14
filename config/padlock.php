@@ -59,6 +59,7 @@ return [
     |--------------------------------------------------------------------------
     |
     | Which domain should the cookie be set to ?
+    | Falls back to Laravel SESSION_DOMAIN (config/sessions.domain) by default
     | .rootdomain.test for all subdomains
     |
     */

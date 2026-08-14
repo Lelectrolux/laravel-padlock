@@ -15,6 +15,7 @@ composer require lelectrolux/laravel-padlock
 # PADLOCK_PASSWORD="padlock"
 # PADLOCK_WHITELIST=
 # PADLOCK_COOKIE_NAME=padlock
+# Domain fallbacks to Laravel SESSION_DOMAIN
 # PADLOCK_COOKIE_DOMAIN=
 ```
 
