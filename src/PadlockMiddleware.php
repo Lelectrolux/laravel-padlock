@@ -33,6 +33,8 @@ readonly class PadlockMiddleware
         private array $whitelist,
         #[Config('padlock.cookieName')]
         private string $cookieName,
+        #[Config('padlock.cookieDomain')]
+        private ?string $cookieDomain,
     ) {}
 
     public function handle(Request $request, Closure $next): mixed
@@ -51,7 +53,7 @@ readonly class PadlockMiddleware
         if ($this->checkPassword($request)) {
             return $this->redirector
                 ->intended()
-                ->withCookie($this->cookieJar->forever($this->cookieName, $this->hasher->make($this->password)));
+                ->withCookie($this->cookieJar->forever($this->cookieName, $this->hasher->make($this->password), domain: $this->cookieDomain));
         }
 
         return $this->padlockResponse($request);

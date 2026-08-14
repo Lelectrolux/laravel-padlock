@@ -52,4 +52,16 @@ return [
     */
 
     'cookieName' => env('PADLOCK_COOKIE_NAME', 'padlock'),
+
+    /*
+    |--------------------------------------------------------------------------
+    | Domain
+    |--------------------------------------------------------------------------
+    |
+    | Which domain should the cookie be set to ?
+    | .rootdomain.test for all subdomains
+    |
+    */
+
+    'cookieDomain' => env('PADLOCK_COOKIE_DOMAIN'),
 ];
